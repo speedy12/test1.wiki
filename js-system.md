@@ -1,6 +1,5 @@
-`/**
- * Created by workstation on 16.03.17.
- */
+`
+ 
 var myuser;
 $("main").load("pages/login.php");
 
